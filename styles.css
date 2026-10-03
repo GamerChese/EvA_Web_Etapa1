@@ -56,6 +56,26 @@ ol{
     grid-template-columns: 1fr 1fr;
     gap: 24px;
     list-style: none;
-    padding: 0;
+    padding: 10px;
     margin: 0;
+}
+
+ol li{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 12px;
+
+    background-color: antiquewhite;
+    border: 1px solid burlywood;
+    padding: 16px;
+    border-radius: 25px;
+}
+
+#subt{
+    text-align: center;
+}
+
+#video{
+    align-items: center;
 }
