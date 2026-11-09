@@ -4,6 +4,11 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Biblioteca "El Pueblo"</title>
+<<<<<<< Updated upstream
+=======
+    <link rel="stylesheet" href="styles.css">
+
+>>>>>>> Stashed changes
 </head>
 <body>
     <header>
@@ -21,9 +26,15 @@
     </header>
 
     <main>
+<<<<<<< Updated upstream
         <h2></h2>
 
         <form action="/procesar" method="post">
+=======
+        
+        <div id="a">
+        <form id="formulario" action="/procesar" method="post">
+>>>>>>> Stashed changes
             <fieldset>
                 <legend><b>Tu opinión nos importa mucho</b></legend>
 
@@ -43,6 +54,26 @@
                 
             </fieldset>
         </form>
+<<<<<<< Updated upstream
+=======
+        <p class="result" id="resultado"></p>
+        </div>
+>>>>>>> Stashed changes
     </main>
+        <script>
+        document.getElementById("formulario").addEventListener("submit", 
+            function(evento){
+                evento.preventDefault();
+                let nombre = document.getElementById("nombre").value;
+                let email = document.getElementById("correo").value;
+                let comentario = document.getElementById("comentario").value;
+
+                if (nombre.trim()==="" || email.trim()==="" || comentario.trim()===""){
+                    document.getElementById("resultado").textContent = "*No puedes dejar campos vacios*"
+                }else{
+                    document.getElementById("resultado").textContent = `Hola ${nombre}, gracias por enviar tu comentario`;
+                }
+            });
+    </script>   
 </body>
 </html>
